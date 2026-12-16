@@ -52,9 +52,9 @@ All data is stored in memory, which means data will be reset when the server res
 
 ## Testing
 
-Install the development dependencies and run the backend tests from the repository root:
+Install the dependencies and run the backend tests from the repository root:
 
 ```
-pip install -r requirements-dev.txt
+pip install -r requirements.txt
 pytest
 ```
